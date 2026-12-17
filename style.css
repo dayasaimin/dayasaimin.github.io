@@ -201,13 +201,43 @@ summary:focus-visible {
 }
 
 .btn-outline {
-    border: 1px solid #94a3b8;
-    color: var(--white);
+    border: 1px solid var(--blue);
+    color: var(--blue);
 }
 
 .btn-outline:hover {
+    background: #eff6ff;
+    border-color: #1d4ed8;
+    color: #1d4ed8;
+}
+
+/* Preserve contrast on dark sections. */
+.hero .btn-outline,
+.contact-section .btn-outline,
+.footer .btn-outline,
+.header .btn-outline {
+    border-color: #94a3b8;
+    color: var(--white);
+}
+
+.hero .btn-outline:hover,
+.contact-section .btn-outline:hover,
+.footer .btn-outline:hover,
+.header .btn-outline:hover {
     background: rgba(255, 255, 255, 0.1);
     border-color: var(--white);
+    color: var(--white);
+}
+
+/* White cards remain light even inside dark sections. */
+.project-card .btn-outline {
+    color: var(--blue);
+    border-color: var(--blue);
+}
+.project-card .btn-outline:hover {
+    background: #eff6ff;
+    border-color: #1d4ed8;
+    color: #1d4ed8;
 }
 
 /* 6. GENERAL SECTIONS */
