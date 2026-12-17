@@ -804,3 +804,15 @@ summary:focus-visible {
 }
 
 /* END OF STYLESHEET */
+/* Project card button contrast override */
+body .project-card a.btn-outline,
+body .project-card button.btn-outline {
+    color: #1d4ed8 !important;
+    border-color: #2563eb !important;
+    background: #ffffff !important;
+}
+body .project-card a.btn-outline:hover,
+body .project-card button.btn-outline:hover {
+    color: #1e40af !important;
+    background: #eff6ff !important;
+}
