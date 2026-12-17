@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CourseMark App | Hidayah Portfolio</title>
+
+    <meta name="description" content="CourseMark App academic performance management system case study.">
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="../index.html" class="logo">
+                HIDAYAH<span>.</span>
+            </a>
+
+            <a href="../index.html#projects" class="btn btn-outline">
+                Back to Portfolio
+            </a>
+        </nav>
+    </header>
+
+<main><section class="hero"><div class="container hero-content"><p class="eyebrow">PROJECT CASE STUDY / 02</p><h1>CourseMark <span>App</span></h1><h2>Academic Performance Management System</h2><p>A full-stack academic management application for lecturers, students and academic advisors.</p><div class="hero-buttons"><a href="https://coursemark-app.infinityfree.io/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Launch Live Demo &nearr;</a> <a href="https://github.com/dayasaimin/course-mark-app" class="btn btn-outline" target="_blank" rel="noopener noreferrer">View GitHub &nearr;</a></div></div></section>
+<section id="overview" class="section"><div class="container"><p class="section-label">01 / OVERVIEW</p><h2 class="section-title">Project Overview</h2><span class="status">Version 1.0 — Read-only Demo / Pre-release</span><div class="about-content"><p>Originally developed as a university project, CourseMark App was restored for a cloud-hosted portfolio demonstration. The restoration involved database reconstruction, API integration and partial recovery of the original interface.</p><p>The demonstration uses synthetic academic records rather than real student information.</p></div><div class="project-stats"><div><strong>3</strong><span>User Roles</span></div><div><strong>8</strong><span>Database Tables</span></div><div><strong>48</strong><span>Demo Mark Records</span></div></div><div class="tags"><span>Vue.js 3</span><span>PHP</span><span>Slim Framework</span><span>MySQL</span><span>REST API</span></div></div></section>
+<section  class="section section-alt"><div class="container"><p class="section-label">02 / CHALLENGE</p><h2 class="section-title">Problem &amp; Proposed Solution</h2><div class="project-grid"><article class="project-card"><h3>Academic record management</h3><p>The project addresses the need to organise course enrolment, assessments, marks and academic performance information.</p></article><article class="project-card"><h3>Role-based digital solution</h3><p>A centralised application provides distinct views for lecturers, students and academic advisors, with access controlled by user role.</p></article></div></div></section>
+<section id="modules" class="section"><div class="container"><p class="section-label">03 / SYSTEM DESIGN</p><h2 class="section-title">User Roles</h2><div class="project-grid"><article class="project-card"><h3>Lecturer</h3><p>View course and student records, assessment components, marks, results and pending grade appeals.</p></article><article class="project-card"><h3>Student</h3><p>Access personal academic records, assessment summaries and performance ranking.</p></article><article class="project-card"><h3>Academic Advisor</h3><p>Review student rankings and academic advisor notes.</p></article></div></div></section>
+<section  class="section section-alt"><div class="container"><p class="section-label">04 / ARCHITECTURE</p><h2 class="section-title">System Architecture</h2><div class="project-grid"><article class="project-card"><h3>Vue.js frontend</h3><p>Role-specific interfaces communicate with the backend through HTTP requests.</p></article><article class="project-card"><h3>PHP Slim REST API</h3><p>Handles authentication, sessions, access checks and academic data requests.</p></article><article class="project-card"><h3>MySQL database</h3><p>Eight relational tables store user accounts, courses, enrolments, assessments, marks, appeals and advisor notes.</p></article></div><div class="education-card" style="margin-top:30px;"><strong>Data flow</strong><p>Vue.js frontend &rarr; PHP Slim REST API &rarr; MySQL database</p><p>Weighted mark = (Raw mark / 100) &times; Assessment percentage. Course scores are calculated by summing weighted marks.</p></div></div></section>
+<section  class="section"><div class="container"><p class="section-label">05 / MY ROLE</p><h2 class="section-title">Project Restoration &amp; Contributions</h2><div class="skills-grid"><article class="skills-card"><h3>Database Reconstruction</h3><p>Reconstructed the relational schema and prepared synthetic demonstration records.</p></article><article class="skills-card"><h3>Deployment &amp; Integration</h3><p>Configured the cloud-hosted application and connected the frontend, API and database.</p></article><article class="skills-card"><h3>Interface Restoration</h3><p>Worked on restoring the original navigation and role-specific layouts.</p></article><article class="skills-card"><h3>Documentation &amp; Testing</h3><p>Prepared GitHub documentation and carried out deployment and functional testing with AI-assisted development support.</p></article></div></div></section>
+<section  class="section section-alt"><div class="container"><p class="section-label">06 / QUALITY ASSURANCE</p><h2 class="section-title">Testing &amp; Validation</h2><div class="project-stats"><div><strong>64/64</strong><span>Reported Initial Passes</span></div><div><strong>20</strong><span>Session Tests</span></div><div><strong>19</strong><span>User Acceptance Tests</span></div></div><div class="about-content"><p>The initial deployed demo recorded 5 authentication, 20 session and access-control, 20 academic module and 19 user acceptance test passes. Later interface changes require regression testing. These results do not constitute a comprehensive security audit.</p></div></div></section>
+<section  class="section"><div class="container"><p class="section-label">07 / ROADMAP</p><h2 class="section-title">Current Limitations &amp; Future Development</h2><div class="skills-grid"><article class="skills-card"><h3>Interactive Analytics</h3><p>Restore the original performance charts.</p></article><article class="skills-card"><h3>Dynamic Filtering</h3><p>Investigate and correct course dropdown updates.</p></article><article class="skills-card"><h3>Original Interface</h3><p>Complete restoration of the original Vue components.</p></article><article class="skills-card"><h3>Data Management</h3><p>Restore secure create, update and delete operations in a future version.</p></article></div><p>Current academic data access is read-only. The GitHub release is a deployment snapshot, including compiled frontend assets, rather than the complete editable Vue source.</p></div></section>
+<section id="demo" class="section section-alt"><div class="container"><p class="section-label">08 / DEMONSTRATION</p><h2 class="section-title">Live Demo &amp; GitHub</h2><div class="project-card"><span class="status">Demo Available</span><h3>CourseMark App v1.0</h3><p>Explore the hosted application and project documentation. The demo uses synthetic data and requires a demo login.</p><div class="hero-buttons"><a href="https://coursemark-app.infinityfree.io/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Launch Live Demo &nearr;</a> <a href="https://github.com/dayasaimin/course-mark-app" class="btn btn-outline" target="_blank" rel="noopener noreferrer">View GitHub &nearr;</a></div><p style="margin-top:20px;">Screenshots will be added after further interface improvements. No production credentials or real student records are provided here.</p></div></div></section>
+<section class="section contact-section"><div class="container"><p class="section-label">09 / CONCLUSION</p><h2 class="section-title">Full-Stack Development &amp; Continuous Learning</h2><p>This project documents practical experience in application restoration, relational databases, API integration and cloud deployment.</p><a href="../index.html#projects" class="btn btn-primary">Back to All Projects</a></div></section>
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+        <div class="container">
+
+            <p>
+                &copy; <span id="year">2026</span>
+                Hidayah. All rights reserved.
+            </p>
+
+            <p>
+                CourseMark App |
+                Professional Project Case Study
+            </p>
+
+        </div>
+    </footer>
+
+    <button id="back-to-top"
+            class="back-to-top"
+            aria-label="Back to top">
+        &#8593;
+    </button>
+
+    <script src="../script.js"></script>
+
+</body>
+</html>
