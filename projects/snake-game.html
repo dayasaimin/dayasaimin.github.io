@@ -1,0 +1,647 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Snake Game | Hidayah Portfolio</title>
+
+    <meta name="description" content="Snake Game development case study using HTML, CSS and JavaScript.">
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="../index.html" class="logo">
+                HIDAYAH<span>.</span>
+            </a>
+
+            <a href="../index.html#projects" class="btn btn-outline">
+                Back to Portfolio
+            </a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="container hero-content">
+
+                <p class="eyebrow">PROJECT CASE STUDY / 05</p>
+
+                <h1>Snake <span>Game</span></h1>
+
+                <h2>Classic Arcade Browser Game</h2>
+
+                <p>
+                    A browser-based Snake Game developed using
+                    HTML, CSS and JavaScript, featuring keyboard
+                    controls, score tracking and collision detection.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="MASUKKAN_URL_GITHUB_PAGES"
+                       class="btn btn-primary"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Play Game &nearr;
+                    </a>
+
+                    <a href="MASUKKAN_URL_GITHUB_REPOSITORY"
+                       class="btn btn-outline"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        View GitHub &nearr;
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- PROJECT OVERVIEW -->
+        <section id="overview" class="section">
+
+            <div class="container">
+
+                <p class="section-label">01 / OVERVIEW</p>
+
+                <h2 class="section-title">Project Overview</h2>
+
+                <span class="status">Completed / Live Demo</span>
+
+                <div class="about-content">
+
+                    <p>
+                        Snake Game is a classic arcade-style game
+                        recreated as a browser-based application.
+                        The player controls a snake that moves around
+                        a game board to collect food and increase
+                        the score.
+                    </p>
+
+                    <p>
+                        The game was developed using vanilla
+                        JavaScript without relying on external
+                        game development frameworks or libraries.
+                    </p>
+
+                    <p>
+                        This project focuses on fundamental
+                        programming concepts, interactive
+                        user interfaces and game logic.
+                    </p>
+
+                </div>
+
+                <div class="project-stats">
+
+                    <div>
+                        <strong>3</strong>
+                        <span>Core Technologies</span>
+                    </div>
+
+                    <div>
+                        <strong>2D</strong>
+                        <span>Canvas Game</span>
+                    </div>
+
+                    <div>
+                        <strong>1</strong>
+                        <span>Player</span>
+                    </div>
+
+                </div>
+
+                <div class="tags">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>Canvas API</span>
+                    <span>Local Storage</span>
+                    <span>GitHub Pages</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CHALLENGE -->
+        <section class="section section-alt">
+
+            <div class="container">
+
+                <p class="section-label">02 / CHALLENGE</p>
+
+                <h2 class="section-title">
+                    Problem &amp; Development Approach
+                </h2>
+
+                <div class="project-grid">
+
+                    <article class="project-card">
+                        <h3>Game Logic</h3>
+
+                        <p>
+                            Implementing snake movement, food
+                            generation and collision detection
+                            requires coordinated game logic.
+                        </p>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>Real-Time Interaction</h3>
+
+                        <p>
+                            The game needs to respond to keyboard
+                            input while maintaining consistent
+                            movement and gameplay.
+                        </p>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>Score Management</h3>
+
+                        <p>
+                            The game should track the player's
+                            current score and preserve the highest
+                            score between sessions.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- GAME FEATURES -->
+        <section id="features" class="section">
+
+            <div class="container">
+
+                <p class="section-label">03 / GAME FEATURES</p>
+
+                <h2 class="section-title">
+                    Key Features
+                </h2>
+
+                <div class="project-grid">
+
+                    <article class="project-card">
+                        <h3>Snake Movement</h3>
+
+                        <p>
+                            Control the snake using keyboard
+                            arrow keys to navigate the game board.
+                        </p>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>Food Collection</h3>
+
+                        <p>
+                            Collect food items to increase
+                            the snake's length and player score.
+                        </p>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>Collision Detection</h3>
+
+                        <p>
+                            Detect collisions with the game board
+                            boundaries and the snake's own body.
+                        </p>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>Score Tracking</h3>
+
+                        <p>
+                            Display the current score and
+                            maintain the player's high score.
+                        </p>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>Pause &amp; Restart</h3>
+
+                        <p>
+                            Allow players to pause the game
+                            and restart a new session.
+                        </p>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>Persistent High Score</h3>
+
+                        <p>
+                            Use browser Local Storage to
+                            preserve the high score between visits.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TECHNICAL IMPLEMENTATION -->
+        <section class="section section-alt">
+
+            <div class="container">
+
+                <p class="section-label">04 / TECHNICAL IMPLEMENTATION</p>
+
+                <h2 class="section-title">
+                    Technologies &amp; Implementation
+                </h2>
+
+                <div class="project-grid">
+
+                    <article class="project-card">
+                        <h3>HTML5</h3>
+
+                        <p>
+                            Provides the game structure, canvas
+                            element, score display and game controls.
+                        </p>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>CSS3</h3>
+
+                        <p>
+                            Defines the visual appearance,
+                            layout, responsive presentation
+                            and game interface.
+                        </p>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>JavaScript</h3>
+
+                        <p>
+                            Handles game logic, keyboard input,
+                            snake movement, food generation,
+                            scoring and collision detection.
+                        </p>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>Canvas API</h3>
+
+                        <p>
+                            Renders the snake, food and game
+                            board through a two-dimensional
+                            drawing context.
+                        </p>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>Local Storage</h3>
+
+                        <p>
+                            Stores the high score locally
+                            in the browser for future sessions.
+                        </p>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>GitHub Pages</h3>
+
+                        <p>
+                            Hosts the static web application
+                            and makes the game accessible
+                            through a public URL.
+                        </p>
+                    </article>
+
+                </div>
+
+                <div class="education-card" style="margin-top:30px;">
+
+                    <strong>Application Structure</strong>
+
+                    <p>
+                        index.html &rarr; style.css &rarr;
+                        script.js
+                    </p>
+
+                    <p>
+                        HTML provides the structure, CSS
+                        handles the presentation and JavaScript
+                        controls the game behaviour.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MY ROLE -->
+        <section class="section">
+
+            <div class="container">
+
+                <p class="section-label">05 / MY ROLE</p>
+
+                <h2 class="section-title">
+                    Individual Development
+                </h2>
+
+                <div class="skills-grid">
+
+                    <article class="skills-card">
+                        <h3>Interface Development</h3>
+
+                        <p>
+                            Designed and structured the game
+                            interface using HTML and CSS.
+                        </p>
+                    </article>
+
+                    <article class="skills-card">
+                        <h3>Game Programming</h3>
+
+                        <p>
+                            Implemented the core game mechanics
+                            and player interaction using JavaScript.
+                        </p>
+                    </article>
+
+                    <article class="skills-card">
+                        <h3>Testing &amp; Debugging</h3>
+
+                        <p>
+                            Tested gameplay behaviour,
+                            keyboard controls and game conditions.
+                        </p>
+                    </article>
+
+                    <article class="skills-card">
+                        <h3>Deployment</h3>
+
+                        <p>
+                            Published the game using GitHub
+                            Pages for public access.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TESTING -->
+        <section class="section section-alt">
+
+            <div class="container">
+
+                <p class="section-label">06 / QUALITY ASSURANCE</p>
+
+                <h2 class="section-title">
+                    Testing &amp; Validation
+                </h2>
+
+                <div class="about-content">
+
+                    <p>
+                        The game was tested to verify its
+                        main gameplay functions and expected
+                        user interactions.
+                    </p>
+
+                </div>
+
+                <div class="project-grid">
+
+                    <article class="project-card">
+                        <h3>Movement Testing</h3>
+
+                        <p>
+                            Verify that keyboard controls
+                            correctly change the snake's direction.
+                        </p>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>Collision Testing</h3>
+
+                        <p>
+                            Verify game-over behaviour when
+                            the snake hits a boundary or itself.
+                        </p>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>Score Testing</h3>
+
+                        <p>
+                            Verify score updates after food
+                            collection and high-score storage.
+                        </p>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>Control Testing</h3>
+
+                        <p>
+                            Verify start, pause and restart
+                            functionality.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FUTURE DEVELOPMENT -->
+        <section class="section">
+
+            <div class="container">
+
+                <p class="section-label">07 / ROADMAP</p>
+
+                <h2 class="section-title">
+                    Future Development
+                </h2>
+
+                <div class="skills-grid">
+
+                    <article class="skills-card">
+                        <h3>Difficulty Levels</h3>
+
+                        <p>
+                            Introduce multiple difficulty
+                            settings with different movement speeds.
+                        </p>
+                    </article>
+
+                    <article class="skills-card">
+                        <h3>Mobile Controls</h3>
+
+                        <p>
+                            Add touch-based controls to improve
+                            gameplay on mobile devices.
+                        </p>
+                    </article>
+
+                    <article class="skills-card">
+                        <h3>Sound Effects</h3>
+
+                        <p>
+                            Introduce sound effects for
+                            food collection and game-over events.
+                        </p>
+                    </article>
+
+                    <article class="skills-card">
+                        <h3>Leaderboard</h3>
+
+                        <p>
+                            Explore a leaderboard feature
+                            to track scores across players.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DEMONSTRATION -->
+        <section id="demo" class="section section-alt">
+
+            <div class="container">
+
+                <p class="section-label">08 / DEMONSTRATION</p>
+
+                <h2 class="section-title">
+                    Live Demo &amp; GitHub
+                </h2>
+
+                <div class="project-card">
+
+                    <span class="status">Live Demo Available</span>
+
+                    <h3>Snake Game</h3>
+
+                    <p>
+                        Try the browser-based game or explore
+                        the source code and project files
+                        on GitHub.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="https://dayasaimin.github.io/snake-game/"
+                           class="btn btn-primary"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Play Game &nearr;
+                        </a>
+
+                        <a href="https://github.com/dayasaimin/snake-game"
+                           class="btn btn-outline"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            View GitHub &nearr;
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONCLUSION -->
+        <section class="section contact-section">
+
+            <div class="container">
+
+                <p class="section-label">09 / CONCLUSION</p>
+
+                <h2 class="section-title">
+                    Learning Through Game Development
+                </h2>
+
+                <p>
+                    This project provided practical experience
+                    in JavaScript programming, interactive
+                    web development, game logic and deployment
+                    using GitHub Pages.
+                </p>
+
+                <p>
+                    It also strengthened my understanding
+                    of how HTML, CSS and JavaScript work
+                    together to build an interactive
+                    browser-based application.
+                </p>
+
+                <a href="../index.html#projects"
+                   class="btn btn-primary">
+                    Back to All Projects
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <p>
+                &copy; <span id="year">2026</span>
+                Hidayah. All rights reserved.
+            </p>
+
+            <p>
+                Snake Game |
+                Individual Project Case Study
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <button id="back-to-top"
+            class="back-to-top"
+            aria-label="Back to top">
+        &#8593;
+    </button>
+
+    <script src="../script.js"></script>
+
+</body>
+</html>
